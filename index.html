@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart FAQ Chatbot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <div class="header">
+        <h2>Smart FAQ Assistant</h2>
+        <p>AI-powered customer support</p>
+    </div>
+
+    <div id="chat-box" class="chat-box">
+        <div class="bot-message">
+            Hello! Welcome. How can I help you today?
+        </div>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="question"
+               placeholder="Type your question...">
+
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
